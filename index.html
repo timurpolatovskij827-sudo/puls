@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0D0D0D">
+  <meta name="description" content="ПУЛЬС — спортивная студия для подростков: функциональные тренировки, растяжка, малые группы. Заявка через куратора.">
+  <title>ПУЛЬС — спортивная студия для подростков</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+  <!-- ШАПКА -->
+  <header class="m-header" id="top">
+    <div class="m-wrap m-header__inner">
+      <a class="m-brand" href="#top" aria-label="Пульс — на главную">
+        <img src="logo.png.webp" alt="Логотип студии Пульс" width="38" height="38">
+        <span class="m-brand__name">ПУЛЬС<span class="m-brand__dot">.</span></span>
+      </a>
+
+      <nav class="m-desktop-nav" aria-label="Основная навигация">
+        <a href="#about">О студии</a>
+        <a href="#directions">Направления</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#signup">Расписание</a>
+      </nav>
+
+      <div class="m-header__actions">
+        <button class="m-icon-btn" id="soundToggle" type="button" aria-pressed="true" aria-label="Выключить звук" title="Включить или выключить звуки сайта">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5 6 9H3v6h3l5 4V5z"></path>
+            <path class="m-wave" d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+            <path class="m-wave" d="M18.5 5.5a9 9 0 0 1 0 13"></path>
+            <path class="m-mute" d="M16 9l5 6M21 9l-5 6"></path>
+          </svg>
+        </button>
+
+        <button class="m-btn m-btn--red m-header__cta" type="button" data-open-modal>Записаться</button>
+
+        <button class="m-burger" id="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ПОЛНОЭКРАННОЕ МЕНЮ -->
+  <div class="m-menu" id="mobileMenu" hidden>
+    <nav class="m-wrap m-menu__nav" aria-label="Мобильная навигация">
+      <a href="#about">О студии</a>
+      <a href="#directions">Направления</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#signup">Расписание</a>
+    </nav>
+    <div class="m-wrap m-menu__cta">
+      <button class="m-btn m-btn--red" type="button" data-open-modal>Записаться</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="m-hero" id="hero" aria-labelledby="heroTitle">
+      <div class="m-wrap">
+        <div class="m-hero__stage">
+          <picture class="m-hero__media">
+            <source media="(max-width: 640px)" srcset="hero-mobile.webp" type="image/webp">
+            <source srcset="hero-desktop.webp" type="image/webp">
+            <img class="m-hero__image" src="hero.jpg" alt="Тренер и подростки на функциональной тренировке в студии Пульс" width="1672" height="941" fetchpriority="high" decoding="async">
+          </picture>
+          <div class="m-hero__scrim" aria-hidden="true"></div>
+          <div class="m-hero__content">
+            <p class="m-eyebrow m-eyebrow--light"><span class="m-eyebrow__line" aria-hidden="true"></span>Спортивная студия для подростков 13–17</p>
+            <h1 id="heroTitle">СИЛА,<br>ГИБКОСТЬ<br><span class="m-hero__accent">И ДРАЙВ</span><br>В ТВОЁМ РИТМЕ</h1>
+            <p class="m-lead">Функциональные тренировки, растяжка и малые группы: стань выносливее, подтянутее и увереннее без скучных нормативов и лишнего шума.</p>
+            <button class="m-btn m-btn--red m-hero__btn" type="button" data-open-modal>
+              Записаться на пробное
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </button>
+            <p class="m-hint">Расписание и первое занятие — через куратора</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О СТУДИИ -->
+    <section class="m-about" id="about" aria-labelledby="aboutTitle">
+      <div class="m-wrap">
+        <div class="m-sec-head"><span class="m-index">01</span><span>О СТУДИИ</span></div>
+        <h2 id="aboutTitle">НЕ «НАДО».<br><span class="m-red">А «ПОЛУЧИЛОСЬ».</span></h2>
+        <p class="m-about__text">Пульс — студия, где подростки качают силу, ловкость и гибкость в своём темпе. Тренируемся малыми группами: тренер видит каждого, подсказывает, подстраховывает и не даёт скучать. Здесь пахнет движением, а не скукой.</p>
+        <div class="m-tags" aria-hidden="true">
+          <span>13–17 лет</span><span>до 8 в группе</span><span>без соревнований за место</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- НАПРАВЛЕНИЯ -->
+    <section class="m-section m-directions" id="directions" aria-labelledby="directionsTitle">
+      <div class="m-wrap">
+        <div class="m-sec-head"><span class="m-index">02</span><span>НАПРАВЛЕНИЯ</span></div>
+        <h2 id="directionsTitle">ТРИ ОПОРЫ<br><span class="m-red">ТВОЕГО ПУЛЬСА</span></h2>
+        <p class="m-section__sub">Выбирай одно или собирай всё сразу — расписание подберёт куратор.</p>
+
+        <div class="m-cards">
+          <article class="m-card">
+            <div class="m-card__top">
+              <span class="m-card__num">01</span>
+              <svg class="m-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M27 4 10 27h12l-2 17 18-24H26l1-16z"></path></svg>
+            </div>
+            <h3>Функциональные тренировки</h3>
+            <p>Сила, выносливость и координация через живые движения. Станешь крепче и перестанешь задыхаться на физре.</p>
+          </article>
+
+          <article class="m-card">
+            <div class="m-card__top">
+              <span class="m-card__num">02</span>
+              <svg class="m-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="9" r="4"></circle><path d="M24 15v12M12 20l12-4 12 4M24 27l-9 17M24 27l9 17"></path></svg>
+            </div>
+            <h3>Растяжка и мобильность</h3>
+            <p>Гибкость, осанка и лёгкость в движении. Меньше зажатости после парты — больше свободы в каждом шаге.</p>
+          </article>
+
+          <article class="m-card">
+            <div class="m-card__top">
+              <span class="m-card__num">03</span>
+              <svg class="m-card__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="15" r="5"></circle><circle cx="33" cy="15" r="5"></circle><path d="M5 40v-5a8 8 0 0 1 8-8h6a8 8 0 0 1 8 8v5M27 40v-5a8 8 0 0 1 8-8h1a7 7 0 0 1 7 7v6"></path></svg>
+            </div>
+            <h3>Малые группы до 8 человек</h3>
+            <p>Тренер видит каждого: подскажет, подстрахует и подгонит нагрузку точно под твой уровень и настроение.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ (свайп-лента) -->
+    <section class="m-section m-reviews" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="m-wrap">
+        <div class="m-sec-head"><span class="m-index">03</span><span>ОТЗЫВЫ</span></div>
+        <h2 id="reviewsTitle">ГОВОРЯТ ТЕ,<br>КТО <span class="m-red">УЖЕ В РИТМЕ</span></h2>
+      </div>
+
+      <div class="m-reviews__rail" id="reviewsRail" aria-label="Отзывы учеников">
+        <article class="m-review">
+          <span class="m-review__quote" aria-hidden="true">“</span>
+          <p class="m-review__name">Алина, 15 лет</p>
+          <p class="m-review__text">Раньше физра была пыткой, а теперь я сама прошусь на тренировку. В малой группе не прячешься — тренер всё время рядом и подбадривает.</p>
+          <p class="m-review__result"><span>РЕЗУЛЬТАТ:</span> 10 подтягиваний и стабильная «пятёрка» по нормативам</p>
+        </article>
+
+        <article class="m-review">
+          <span class="m-review__quote" aria-hidden="true">“</span>
+          <p class="m-review__name">Максим, 16 лет</p>
+          <p class="m-review__text">Пришёл ради силы, остался ради атмосферы. Никакого занудства: пришёл, размялся, поработал и ушёл с приливом энергии.</p>
+          <p class="m-review__result"><span>РЕЗУЛЬТАТ:</span> 18 отжиманий вместо трёх за два месяца</p>
+        </article>
+
+        <article class="m-review">
+          <span class="m-review__quote" aria-hidden="true">“</span>
+          <p class="m-review__name">Соня, 14 лет</p>
+          <p class="m-review__text">Растяжка поначалу пугала, но спина перестала болеть после школы, а движения стали лёгкими. Теперь растяжка — моё любимое занятие.</p>
+          <p class="m-review__result"><span>РЕЗУЛЬТАТ:</span> села на продольный шпагат за три месяца</p>
+        </article>
+      </div>
+
+      <div class="m-dots" id="reviewDots" aria-hidden="true"></div>
+    </section>
+
+    <!-- ЗАЯВКА -->
+    <section class="m-signup" id="signup" aria-labelledby="signupTitle">
+      <svg class="m-signup__pulse" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M0 60h300l40-46 46 92 42-70 36 24h260l38-38 42 76 38-62 30 24h568" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <div class="m-wrap m-signup__inner">
+        <p class="m-eyebrow m-eyebrow--dark"><span class="m-eyebrow__line" aria-hidden="true"></span>РАСПИСАНИЕ И ПЕРВОЕ ЗАНЯТИЕ</p>
+        <h2 id="signupTitle">ВКЛЮЧИ<br>СВОЙ ПУЛЬС</h2>
+        <p class="m-signup__text">Оставь заявку — куратор подберёт направление, группу и удобное время под твой ритм.</p>
+        <button class="m-btn m-btn--dark m-signup__btn" type="button" data-open-modal>
+          Записаться
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="m-footer">
+    <div class="m-wrap m-footer__inner">
+      <div class="m-footer__brand">
+        <img src="logo.png.webp" alt="" width="38" height="38" loading="lazy" decoding="async">
+        <span>ПУЛЬС</span>
+        <small>спортивная студия для подростков</small>
+      </div>
+      <div class="m-footer__meta">
+        <p class="m-footer__curator">Передача заявки — через куратора</p>
+        <p class="m-footer__copy">© 2026 ПУЛЬС</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ПЛАВАЮЩАЯ КНОПКА -->
+  <div class="m-cta-bar" id="ctaBar">
+    <div class="m-wrap">
+      <button class="m-btn m-btn--red" type="button" data-open-modal>Записаться</button>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА-ШТОРКА -->
+  <div class="m-modal" id="modal" hidden>
+    <div class="m-modal__backdrop" data-close-modal></div>
+    <div class="m-sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="m-sheet__grip" aria-hidden="true"></div>
+      <button class="m-sheet__close" type="button" data-close-modal aria-label="Закрыть окно">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+      </button>
+
+      <div id="modalFormView">
+        <p class="m-eyebrow m-eyebrow--dark"><span class="m-eyebrow__line" aria-hidden="true"></span>ЗАЯВКА НА ЗАНЯТИЕ</p>
+        <h2 id="modalTitle">ВКЛЮЧИМ<br><span class="m-red">ПУЛЬС?</span></h2>
+        <p class="m-sheet__subtitle">Заполни пару строк — куратор свяжется с тобой и подберёт группу.</p>
+
+        <form class="m-form" id="signupForm" novalidate>
+          <div class="m-field">
+            <label for="fieldName">Имя</label>
+            <input id="fieldName" name="name" type="text" placeholder="Как тебя зовут" autocomplete="name" required>
+          </div>
+          <div class="m-field">
+            <label for="fieldPhone">Телефон</label>
+            <input id="fieldPhone" name="phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+          </div>
+          <div class="m-field">
+            <label for="fieldDirection">Направление</label>
+            <div class="m-select">
+              <select id="fieldDirection" name="direction" required>
+                <option value="" disabled selected>Выбери направление</option>
+                <option value="Функциональные тренировки">Функциональные тренировки</option>
+                <option value="Растяжка и мобильность">Растяжка и мобильность</option>
+                <option value="Малые группы">Малые группы</option>
+                <option value="Пробное занятие">Пробное занятие</option>
+              </select>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </div>
+          </div>
+          <p class="m-error" id="formError" role="alert" hidden></p>
+          <button class="m-btn m-btn--red" type="submit">Отправить заявку</button>
+        </form>
+      </div>
+
+      <div class="m-success" id="modalSuccess" hidden>
+        <div class="m-success__check" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="m10 25 10 10 18-22"></path></svg>
+        </div>
+        <h3>Заявка отправлена куратору</h3>
+        <p>Скоро куратор подберёт направление, группу и время под твой ритм.</p>
+        <button class="m-btn m-btn--dark" type="button" data-close-modal>Отлично</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="mobile.js"></script>
+</body>
+</html>
